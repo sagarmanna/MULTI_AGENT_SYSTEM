@@ -1,0 +1,41 @@
+# Core LangChain + LCEL Runnables
+langchain
+langchain-core
+langchain-community
+langchain-openai
+
+# Agent orchestration / ReAct-style agents
+langgraph
+
+# OpenAI API
+openai
+
+# Tavily Search Tool
+langchain-tavily
+tavily-python
+
+# BeautifulSoup web scraping
+beautifulsoup4
+requests
+lxml
+
+# Environment variables
+python-dotenv
+
+# API backend optional
+fastapi
+uvicorn
+
+# Data validation
+pydantic
+
+# Async HTTP support
+httpx
+aiohttp
+
+# Utilities
+numpy
+pandas
+
+# UI
+streamlit
