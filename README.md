@@ -8,6 +8,8 @@ Try the deployed app here:
 
 [https://multiagentsystem9.streamlit.app/](https://multiagentsystem9.streamlit.app/)
 
+Demo : https://www.loom.com/share/9a4be512837d4850bbfa33e41565cb48
+
 ## Features
 
 - Multi-agent research workflow
